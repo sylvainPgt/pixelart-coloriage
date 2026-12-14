@@ -38,5 +38,10 @@
     "@types/react-dom": "19.1.9",
     "playwright": "^1.62.1",
     "typescript": "5.9.2"
+  },
+  "overrides": {
+    "@capacitor/cli": {
+      "tar": "^8.0.2"
+    }
   }
 }
