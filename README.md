@@ -17,55 +17,20 @@ Ouvrez ensuite `http://localhost:3000`.
 2. Vercel détecte automatiquement Next.js et exécute `npm run build`.
 3. Cliquez sur **Deploy** : aucune variable d'environnement n'est requise.
 
-Le fichier `vercel.json` documente explicitement la commande de build. L'ancien prototype Streamlit reste présent temporairement pour référence.
-
-Une application web simple et ludique pour transformer vos images en pixel art à colorier — idéale pour les enfants, les parents, les profs ou les fans de DIY !
-
-![demo](assets/assets_demo.png)
-
+Le fichier `vercel.json` documente explicitement la commande de build.
 
 ---
 
-## 🚀 Fonctionnalités
+## Ancien prototype Streamlit
 
-- 🖼️ Upload de n'importe quelle image (JPEG/PNG)
-- 📏 Réglage de la taille de la grille (ex : 10x10 à 50x50)
-- 🎯 Ajustement de la taille des points
-- 💾 Aperçu instantané et téléchargement du résultat
+Le prototype Python a été retiré de `main` le 28/12/2026. Son service Render (`pixelart-coloriage`) est suspendu, pas supprimé ; il servait le commit `5e0ae99`. Le dernier code avant retrait reste sur la branche `archive/streamlit-prototype` (commit `96e6629`) :
 
----
+```bash
+git fetch origin archive/streamlit-prototype
+git switch archive/streamlit-prototype
+```
 
-## ▶️ Lancer l'application en local
-
-# 1. Cloner le dépôt
-git clone https://github.com/sylvainPgt/pixelart-coloriage.git
-cd pixelart-coloriage
-
-# 2. Créer un environnement virtuel
-python -m venv venv
-.\venv\Scripts\activate
-
-# 3. Installer les dépendances
-pip install -r requirements.txt
-
-# 4. Lancer l'app
-streamlit run app.py
-
-## 📦 Dépendances
-
-- [streamlit](https://streamlit.io/)
-- [matplotlib](https://matplotlib.org/)
-- [numpy](https://numpy.org/)
-- [Pillow (PIL)](https://python-pillow.org/)
-
----
-
-## 🌐 Déploiement (à venir)
-
-- [ ] Démo publique via Hugging Face Spaces ou Streamlit Cloud
-- [ ] Packs de modèles pixel art préfaits
-- [ ] Export PDF haute résolution
-- [ ] Version mobile ou app tablette ?
+Retour en arrière : annuler le commit d'archivage (`git revert`), puis « Resume » dans Render. Avant toute réouverture au public, mettre à jour les dépendances Python (Pillow 13.0.0 est visé par GHSA-rr9w-vmjp-9cg9).
 
 ---
 
